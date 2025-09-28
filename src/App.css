@@ -1,0 +1,33 @@
+/* Contenidor principal: no cal que l’header s’estiri */
+.app-content {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;          /* millor que height: 100vh si hi ha barres/UA */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 24px;
+}
+
+/* L’header deixa d’ocupar espai extra */
+.App-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  /* elimina això si el tenies: flex: 1; */
+  gap: 8px;
+  background: transparent;
+  color: #111;
+}
+
+/* Botó fixat a la part inferior del viewport */
+.App-cta {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  margin: 0;                 /* anul·la marges que l’empenyin */
+  z-index: 3;                /* per sobre del mapa */
+}
